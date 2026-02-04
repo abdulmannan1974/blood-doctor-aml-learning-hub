@@ -1,0 +1,1461 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AML Learning Hub | Blood Doctor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="brand-pill">Blood&#x1FA78;Doctor</div>
+      <h1>Acute Myeloid Leukaemia (AML) — From Molecules to Bedside</h1>
+      <p class="hero-subtitle">
+        A high-yield, concept-first learning resource for haematology trainees and junior physicians.
+        Built to clarify the molecular genetics, cytogenetics, diagnostics, and therapeutic strategy of AML.
+      </p>
+      <div class="hero-meta">
+        <div>
+          <div class="meta-label">Author</div>
+          <div class="meta-value">Dr Abdul Mannan FRCPath FCPS</div>
+        </div>
+        <div>
+          <div class="meta-label">Contact</div>
+          <div class="meta-value">blooddoctor.co@gmail.com</div>
+        </div>
+        <div>
+          <div class="meta-label">Focus</div>
+          <div class="meta-value">Molecular | Cytogenetics | MRD | Treatment</div>
+        </div>
+      </div>
+      <div class="hero-actions">
+        <a class="btn primary" href="#start-here">Start Here</a>
+        <a class="btn ghost" href="#quiz">Test Your Knowledge</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="sticky-nav">
+    <div class="container nav-grid">
+      <a href="#start-here">Overview</a>
+      <a href="#clinical">Clinical</a>
+      <a href="#molecular">Molecular</a>
+      <a href="#classification">Classification</a>
+      <a href="#diagnosis">Diagnosis</a>
+      <a href="#prognosis">Prognosis</a>
+      <a href="#treatment">Treatment</a>
+      <a href="#apl">APML</a>
+      <a href="#relapse">Relapse</a>
+      <a href="#future">Future</a>
+      <a href="#figures">Figures</a>
+      <a href="#quiz">Quiz</a>
+      <a href="#abbreviations">Abbreviations</a>
+      <a href="#bibliography">Bibliography</a>
+    </div>
+  </nav>
+
+  <main>
+    <section id="start-here" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Start Here: AML in One Screen</h2>
+          <p>Key facts you should be able to say from memory.</p>
+        </div>
+        <div class="grid three">
+          <div class="card">
+            <h3>Epidemiology</h3>
+            <ul>
+              <li>Incidence around 5 per 100,000 per year.</li>
+              <li>About 1.4x more common in males.</li>
+              <li>Incidence rises with age: ~1 per 100,000 in children, peaking ~28 per 100,000 in ages 80 to 84.</li>
+              <li>Risk factors: benzene exposure (proven), therapy-related AML after chemo, radiotherapy, or immunotherapy, and clonal haematopoiesis.</li>
+              <li>Associations reported with smoking, obesity, and fungicide exposure.</li>
+              <li>Therapy-related AML is rising with wider adjuvant chemotherapy use.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Clinical Core</h3>
+            <ul>
+              <li>Bone marrow failure drives anaemia, infection, and bleeding.</li>
+              <li>10% present with hyperleucocytosis (WCC &gt; 100 x 10^9/L).</li>
+              <li>Extramedullary disease: myeloid sarcoma and leukaemia cutis.</li>
+              <li>Emergency risks: leucostasis, tumour lysis syndrome (TLS), DIC.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Genetics First</h3>
+            <ul>
+              <li>Recurrent genetic abnormalities define AML entities.</li>
+              <li>Balanced translocations in about one third of cases.</li>
+              <li>Most cases carry 3 to 5 driver lesions and &gt; 96% have at least one driver gene mutation.</li>
+              <li>Risk and therapy are driven by molecular and cytogenetic profile.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Outcomes</h3>
+            <ul>
+              <li>15 to 39 years: 5-year survival rose from ~41% (1990-1999) to ~63% (2010-2017).</li>
+              <li>&gt; 70 years: 5-year survival around 5% (2010-2017).</li>
+              <li>Improvements driven by induction, consolidation, SCT, supportive care, and newer targeted therapies.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="callout info">
+          <strong>Clonal haematopoiesis:</strong> Somatic clones can precede AML by decades. Progression is not inevitable and risk modifiers are still being defined.
+        </div>
+        <div class="callout warning">
+          <strong>High-yield emergency:</strong> Suspected APML with DIC? Start all-trans retinoic acid immediately while confirming PML::RARA. Early therapy can reverse coagulopathy.
+        </div>
+      </div>
+    </section>
+
+    <section id="clinical" class="section alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Clinical Presentation and Emergencies</h2>
+          <p>Symptoms are mostly marrow-failure related. Recognise patterns that require urgent intervention.</p>
+        </div>
+        <div class="callout info">
+          AML is characterised by overproduction of immature myeloid blasts at the expense of mature granulocytes, lymphocytes, red cells, and platelets.
+        </div>
+        <div class="grid two">
+          <div class="card">
+            <h3>Core Symptoms</h3>
+            <ul>
+              <li>Constitutional: fatigue, anorexia, weight loss, night sweats.</li>
+              <li>Bone pain can occur with heavy marrow infiltration.</li>
+              <li>Anaemia: fatigue, dyspnoea, pallor, light-headedness, headaches, feeling cold.</li>
+              <li>Thrombocytopenia: bruising, petechiae, bleeding gums, epistaxis, heavy menses.</li>
+              <li>Neutropenia: bacterial, fungal, viral, and protozoal infections.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Physical and Organ Involvement</h3>
+            <ul>
+              <li>Hepatosplenomegaly and lymphadenopathy are uncommon but possible.</li>
+              <li>Gum hypertrophy and infiltration: common in monocytic or myelomonocytic AML.</li>
+              <li>Leukaemia cutis: 10 to 15% overall, up to 50% in acute myelomonocytic leukaemia.</li>
+              <li>CNS disease is rare (&lt; 1% at presentation) but more frequent at relapse (~3%) and carries poor prognosis.</li>
+              <li>Myeloid sarcoma: extramedullary mass, often linked to t(8;21) or inv(16).</li>
+            </ul>
+          </div>
+        </div>
+        <div class="grid three">
+          <div class="callout danger">
+            <h4>Hyperleucocytosis</h4>
+            <p>WCC &gt; 100 x 10^9/L in ~10% of cases. Early death risk up to 20% vs ~5% without hyperleucocytosis.</p>
+          </div>
+          <div class="callout danger">
+            <h4>Leucostasis</h4>
+            <p>Rare but severe. Blurred vision, retinal bleeds, mucosal bleeding, neurological symptoms from headache to stroke-like events, seizures, coma.</p>
+          </div>
+          <div class="callout danger">
+            <h4>Tumour Lysis &amp; DIC</h4>
+            <p>TLS in ~15% during induction, especially if pre-treatment WCC &gt; 25 x 10^9/L. DIC is typical in APML and can be reversed by prompt ATRA; uncommon otherwise but up to 40% with hyperleucocytosis and treated with platelet and coagulation factor support.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="molecular" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Molecular Pathogenesis and Cytogenetics</h2>
+          <p>AML develops through cooperating genetic lesions that block differentiation, increase survival, and drive clonal expansion.</p>
+        </div>
+
+        <div class="grid two">
+          <div class="card">
+            <h3>How AML Arises</h3>
+            <ul>
+              <li>Secondary AML (sAML): ~10 to 20% (after MDS or MPN).</li>
+              <li>Therapy-related AML (tAML): ~10 to 15% (after chemo, radiotherapy, immunotherapy).</li>
+              <li>De novo AML: majority; often preceded by years of clonal haematopoiesis.</li>
+              <li>Genetic lesions co-occur or are mutually exclusive, showing pathway-level cooperation.</li>
+              <li>AML was the first cancer sequenced and remains one of the most genetically characterised cancers.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Balanced Rearrangements</h3>
+            <ul>
+              <li>Present in about one third of cases.</li>
+              <li>Often involve transcription factors (RUNX1, RARA, CBF), epigenetic regulators (KMT2A, KMT3A, NSD1), or nuclear pore genes (NUP98, NUP214).</li>
+              <li>Fusions can disrupt native protein function or create new oncogenic functions.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="grid three">
+          <div class="card">
+            <h3>Core-Binding Factor AML</h3>
+            <p>t(8;21) RUNX1::RUNX1T1 and inv(16) CBFB::MYH11 occur in ~12% and confer favourable prognosis by disrupting CBF complex maturation signals.</p>
+          </div>
+          <div class="card">
+            <h3>PML::RARA (APML)</h3>
+            <p>t(15;17) fusion recruits transcriptional repressors, blocking maturation. ATRA or ATO can relieve the block. Other rare RARA fusions exist.</p>
+          </div>
+          <div class="card">
+            <h3>KMT2A Rearrangements</h3>
+            <p>&gt; 70 partners (AF4, AF9, AF10, ENL are most common). KMT2A fusions drive gene activation via the super-elongation complex and DOT1L, and require Menin.</p>
+          </div>
+        </div>
+
+        <div class="grid two">
+          <div class="card">
+            <h3>Aneuploidy and Unbalanced Changes</h3>
+            <ul>
+              <li>Present in ~20% of AML; loss events are more common than gain.</li>
+              <li>Monosomy 7 is the commonest (~5%); trisomy 8 the commonest gain (~10%).</li>
+              <li>Loss of 5q, 7q, 17p common; 17p loss often involves TP53.</li>
+              <li>Loss leads to tumour suppressor gene haploinsufficiency (e.g., MLL3, CUX1, EZH2).</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Complex Karyotype</h3>
+            <ul>
+              <li>&gt; 3 aberrations (excluding t(15;17), t(8;21), inv(16), KMT2A rearranged).</li>
+              <li>~10 to 12% of cases, more frequent with age.</li>
+              <li>Often TP53-mutated, therapy-related, and very poor prognosis.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="section-header">
+          <h3>Functional Classes of AML Driver Mutations (8 Categories)</h3>
+          <p>These classes explain the biology and help predict therapy response.</p>
+        </div>
+        <div class="grid three">
+          <div class="card">
+            <h4>NPM1 (Nucleophosmin)</h4>
+            <p>~25% of cases. Often de novo and normal-karyotype, late event, and usually mutually exclusive with translocations. Rare in other cancers. Causes cytoplasmic dislocation, HOXA/HOXB activation, reduced apoptosis.</p>
+          </div>
+          <div class="card">
+            <h4>Signalling Pathways</h4>
+            <p>~60% of AML. FLT3-ITD (~25%) adverse, FLT3-TKD (~7%) uncertain. Other: KIT, KRAS, NRAS, PTPN11, NF1.</p>
+          </div>
+          <div class="card">
+            <h4>Epigenetic Modifiers</h4>
+            <p>~80% overall. DNMT3A (~20%, R882 common, dominant-negative), TET2 (~15% DNA demethylase), ASXL1 (~6%), IDH1 (~7%), IDH2 (~9%). ASXL1 interacts with PRC2/BAP1 and affects H3K27me3/H2AK119Ub. IDH mutations create 2-HG, are mutually exclusive with TET2, and are targetable.</p>
+          </div>
+          <div class="card">
+            <h4>Spliceosome</h4>
+            <p>15 to 20% of cases: SRSF2, SF3B1, U2AF1, ZRSR2. Often indicates AML evolved from MDS and alters splicing patterns (exon inclusion, skipping, or cryptic splice sites).</p>
+          </div>
+          <div class="card">
+            <h4>Myeloid Transcription Factors</h4>
+            <p>RUNX1 (poor risk) and CEBPA (~10% each). Only in-frame bZIP CEBPA mutations are favourable. Both can be germline.</p>
+          </div>
+          <div class="card">
+            <h4>Tumour Suppressors</h4>
+            <p>TP53 (~10%), linked to complex karyotype, tAML, and very poor outcomes.</p>
+          </div>
+          <div class="card">
+            <h4>Cohesin Complex</h4>
+            <p>STAG2, RAD21, SMC3, SMC1A (~10%). Controls chromatid cohesion, DNA looping, and repair; mutations disrupt differentiation programs.</p>
+          </div>
+          <div class="card">
+            <h4>Transcription Factor Fusions</h4>
+            <p>Core-binding factor and other fusion-driven AMLs that disrupt normal transcriptional programs.</p>
+          </div>
+        </div>
+        <div class="callout info">
+          With modern panels, driver mutations are found in &gt; 96% of cases. About 86% carry two or more drivers, and the average AML case has 3 to 5 molecular lesions.
+        </div>
+      </div>
+    </section>
+
+    <section id="germline" class="section alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Germline Predisposition: When AML Runs in Families</h2>
+          <p>Germline mutations may also cause platelet disorders, organ dysfunction, or other malignancies. Take a detailed personal and family history.</p>
+        </div>
+        <div class="callout info">
+          Germline predisposition should be considered at any age, especially with: multiple malignancies, young AML onset, family history within two generations, or suggestive mutations.
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Gene / Pathway</th>
+                <th>Haematologic Malignancy</th>
+                <th>Haematologic Abnormality</th>
+                <th>Other Malignancies / Features</th>
+                <th>Syndrome</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>CEBPA</td>
+                <td>AML</td>
+                <td>No common abnormalities</td>
+                <td>No other malignancies noted</td>
+                <td>Familial AML with mutated CEBPA</td>
+              </tr>
+              <tr>
+                <td>DDX41</td>
+                <td>MDS and AML; less commonly lymphoma</td>
+                <td>Cytopenia</td>
+                <td>No other malignancies common</td>
+                <td>Familial AML with mutated DDX41</td>
+              </tr>
+              <tr>
+                <td>GATA2</td>
+                <td>MDS and AML</td>
+                <td>Immunodeficiency, BMF, monocytopenia, B-cell lymphopenia</td>
+                <td>Lymphoedema, pulmonary alveolar proteinosis, congenital deafness</td>
+                <td>Emberger syndrome, MonoMac</td>
+              </tr>
+              <tr>
+                <td>RUNX1</td>
+                <td>MDS/AML; less commonly T-ALL</td>
+                <td>Thrombocytopenia and platelet dysfunction</td>
+                <td>No other malignancies common</td>
+                <td>Familial platelet disorder with propensity to myeloid malignancy</td>
+              </tr>
+              <tr>
+                <td>ETV6</td>
+                <td>ALL, MDS, AML</td>
+                <td>Thrombocytopenia and platelet dysfunction</td>
+                <td>No other malignancies common</td>
+                <td>Thrombocytopenia</td>
+              </tr>
+              <tr>
+                <td>ANKRD26</td>
+                <td>AML</td>
+                <td>Lifelong thrombocytopenia and platelet dysfunction</td>
+                <td>Not described</td>
+                <td>Thrombocytopenia</td>
+              </tr>
+              <tr>
+                <td>TP53</td>
+                <td>MDS and AML</td>
+                <td>Not observed</td>
+                <td>Osteosarcoma, breast cancer, soft tissue sarcoma, brain tumours, adrenocortical carcinoma</td>
+                <td>Li-Fraumeni syndrome</td>
+              </tr>
+              <tr>
+                <td>Trisomy 21</td>
+                <td>AML and ALL</td>
+                <td>Transient abnormal myelopoiesis</td>
+                <td>Congenital anomalies and cardiac disease</td>
+                <td>Down syndrome</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout warning">
+          Children with trisomy 21 have ~150x higher AML risk in the first 5 years. Transient abnormal myelopoiesis occurs in ~30% within 6 months, usually with GATA1 exon 2 or 3 mutations, and 20 to 30% progress to AML with additional mutations.
+        </div>
+        <div class="callout info">
+          Germline RUNX1 mutations confer ~44% lifetime risk of myeloid malignancy. Germline CEBPA mutations often show near-complete penetrance in young adulthood, while germline GATA2 mutations carry at least ~33% lifetime risk. DDX41 germline variants show long latency and R525H often arises somatically. DNA repair and familial cancer genes (BRCA1/2, CHEK2, TP53, PALB2, Lynch) are found in ~20% of AML cases and may trigger family screening.
+        </div>
+      </div>
+    </section>
+
+    <section id="clonal" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Clonal Evolution and Relapse</h2>
+          <p>Relapse is driven by genetic evolution and microenvironmental escape.</p>
+        </div>
+        <div class="grid two">
+          <div class="card">
+            <h3>Core Concepts</h3>
+            <ul>
+              <li>Most patients achieve morphological CR, but relapse remains the main cause of AML mortality.</li>
+              <li>AML is heterogeneous: multiple subclones and leukaemia stem cells can coexist.</li>
+              <li>Relapse can arise from dominant clones, minor subclones present at diagnosis, or new clones emerging on therapy.</li>
+              <li>Non-genetic resistance (microenvironment) can be decisive.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Examples of Resistance</h3>
+            <ul>
+              <li>FLT3 inhibitor resistance: FLT3 F691L mutation or NRAS/KRAS expansion.</li>
+              <li>IDH inhibitor resistance: binding-site mutations or isoform switching (IDH1 to IDH2 or vice versa).</li>
+              <li>Evolution patterns: linear, branched, or mixed.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="callout info">
+          Relapse clones often pre-exist at low levels. Genetic changes can occur early after treatment starts, before overt relapse.
+        </div>
+      </div>
+    </section>
+
+    <section id="classification" class="section alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Classification (ICC 2022 Framework)</h2>
+          <p>Genetics now drives AML classification. Recurrent genetic abnormalities override morphology.</p>
+        </div>
+        <div class="algorithm">
+          <div class="flow">
+            <div class="flow-step">
+              <h4>Step 1: Identify AML-defining genetic lesions</h4>
+              <p>If a recurrent AML-defining abnormality is present, AML is diagnosed with &gt; 10% blasts.</p>
+            </div>
+            <div class="flow-step">
+              <h4>Step 2: If no defining lesion</h4>
+              <p>10 to 19% blasts is classified as MDS/AML. &ge; 20% becomes AML and is further subtyped.</p>
+            </div>
+            <div class="flow-step">
+              <h4>Step 3: Assign molecular subtype</h4>
+              <p>TP53-mutated AML is its own entity. MDS-related gene mutations or cytogenetics define separate categories. Others are AML NOS.</p>
+            </div>
+            <div class="flow-step">
+              <h4>Step 4: Add qualifiers</h4>
+              <p>Therapy-related, prior MDS/MPN, or germline predisposition are added as qualifiers to the genetic entity.</p>
+            </div>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>ICC Category</th>
+                <th>Key Examples</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>AML with recurrent genetic abnormalities (&gt; 10% blasts)</td>
+                <td>
+                  APL with t(15;17)/PML::RARA, t(8;21) RUNX1::RUNX1T1, inv(16)/CBFB::MYH11, t(9;11)/MLLT3::KMT2A, t(6;9)/DEK::NUP214,
+                  inv(3)/t(3;3) GATA2/MECOM, other rare recurring fusions, mutated NPM1, in-frame bZIP CEBPA, t(9;22) BCR::ABL1
+                </td>
+              </tr>
+              <tr>
+                <td>AML or MDS/AML (10 to 19% blasts vs &ge; 20% blasts)</td>
+                <td>TP53-mutated AML, myelodysplasia-related gene mutations (SF3B1, SRSF2, U2AF1, ZRSR2, EZH2, BCOR, ASXL1, RUNX1, STAG2), myelodysplasia-related cytogenetics, AML NOS</td>
+              </tr>
+              <tr>
+                <td>Acute leukaemia of ambiguous lineage</td>
+                <td>AUL, MPAL with t(9;22), MPAL with KMT2A, MPAL B/myeloid, MPAL T/myeloid</td>
+              </tr>
+              <tr>
+                <td>Myeloid proliferations related to Down syndrome</td>
+                <td>Transient abnormal myelopoiesis; myeloid leukaemia associated with Down syndrome</td>
+              </tr>
+              <tr>
+                <td>Other entities</td>
+                <td>Blastic plasmacytoid dendritic cell neoplasm</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout info">
+          Rare RARA fusions, additional KMT2A partners, and MECOM-related events should be explicitly reported. AML with BCR::ABL1 requires &gt; 20% blasts and no prior CML. Complex karyotype usually means 3 or more unrelated abnormalities (excluding hyperdiploidy without structural changes).
+        </div>
+      </div>
+    </section>
+
+    <section id="diagnosis" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Diagnostic Workup: What to Send, What to Look For</h2>
+          <p>Diagnosis is multi-modal: morphology, immunophenotyping, cytogenetics, and molecular testing.</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Domain</th>
+                <th>Key Components</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>History</td>
+                <td>
+                  Comorbidities and prior malignancy; bleeding history; family history within two generations; prior therapy (chemo, radiotherapy, immunotherapy);
+                  smoking or benzene exposure; performance status; prior haematologic disorder.
+                </td>
+              </tr>
+              <tr>
+                <td>Examination</td>
+                <td>Infection, skin (leukaemia cutis, Sweet syndrome), CNS or testicular involvement, syndromic clues to germline predisposition.</td>
+              </tr>
+              <tr>
+                <td>Blood Tests</td>
+                <td>Full blood count, blood film (blast count), biochemistry panel, coagulation studies, viral screens, HLA typing for potential SCT candidates.</td>
+              </tr>
+              <tr>
+                <td>Other Tests</td>
+                <td>ECG, chest X-ray, echocardiogram (if anthracycline), pregnancy test, biobanking, fertility counselling and cryopreservation, lumbar puncture if CNS concern.</td>
+              </tr>
+              <tr>
+                <td>Bone Marrow</td>
+                <td>Aspirate and trephine (mandatory if dry tap). Blast count from at least 500 cells. Peripheral blood is acceptable if high blast count (&gt; 2 x 10^9/mL) and aspirate not feasible.</td>
+              </tr>
+              <tr>
+                <td>Immunophenotyping</td>
+                <td>
+                  Precursors: CD34, CD117, HLA-DR. Myeloid: CD33, CD13, MPO. Maturation: CD11b, CD15, CD65, CD64.
+                  Monocytic: CD14, CD36, CD64, CD11c, CD4, CD38. Megakaryocytic: CD41, CD61, CD36. Erythroid: CD235a, CD71, CD36.
+                  MRD core: CD34, CD117, CD45, CD33, CD13, CD56, CD7, HLA-DR (plus CD64/CD11b/CD4 if monocytic). Flow cytometry also establishes LAIP for MRD tracking.
+                </td>
+              </tr>
+              <tr>
+                <td>Genetics</td>
+                <td>
+                  Karyotype (20 metaphases), FISH/PCR for CBFB::MYH11, RUNX1::RUNX1T1, BCR::ABL1 and others. If APML suspected: PML::RARA. Baseline qPCR for NPM1, CBFB::MYH11, RUNX1::RUNX1T1 for later MRD.
+                  Essential mutations: FLT3-ITD/TKD, IDH1/2, NPM1, CEBPA (in-frame bZIP), DDX41, TP53, ASXL1, BCOR, EZH2, RUNX1, SF3B1, SRSF2,
+                  STAG2, U2AF1, ZRSR2. Desirable: ANKRD26, BCORL1, BRAF, CBL, CSF3R, DNMT3A, ETV6, GATA2, JAK2, KIT, KRAS, NRAS, NF1, PHF6,
+                  PPM1D, PTPN11, RAD21, SETBP1, TET2, WT1.
+                  Specific FISH panels are available for paediatric AML.
+                </td>
+              </tr>
+              <tr>
+                <td>Germline Testing</td>
+                <td>Skin biopsy preferred; saliva or buccal swab acceptable if blasts cleared from peripheral blood.</td>
+              </tr>
+              <tr>
+                <td>Advanced</td>
+                <td>Whole genome sequencing when available.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="prognosis" class="section alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Prognosis and Risk Stratification (ELN 2022)</h2>
+          <p>Genetics explains about two thirds of survival variability. Patient factors still matter.</p>
+        </div>
+        <div class="grid two">
+          <div class="card">
+            <h3>Key Non-Genetic Factors</h3>
+            <ul>
+              <li>Performance status (ECOG/WHO), creatinine, albumin.</li>
+              <li>Haemoglobin, platelet count, WBC, peripheral blast percentage.</li>
+              <li>Age is a proxy for comorbidity and biology and is secondary to genetics.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Genetic Nuance</h3>
+            <ul>
+              <li>CBFB::MYH11 or CEBPA bZIP mutations: ~70% 5-year overall survival.</li>
+              <li>TP53 mutations and complex karyotype: worst prognosis.</li>
+              <li>Co-mutation patterns can modify risk beyond single-gene categories.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Favourable</th>
+                <th>Intermediate</th>
+                <th>Adverse</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>t(8;21) RUNX1::RUNX1T1</td>
+                <td>NPM1 mutated with FLT3-ITD</td>
+                <td>t(6;9) DEK::NUP214</td>
+              </tr>
+              <tr>
+                <td>inv(16)/t(16;16) CBFB::MYH11</td>
+                <td>NPM1 wild-type with FLT3-ITD (no adverse lesions)</td>
+                <td>t(v;11q23.3) KMT2A rearranged (excluding KMT2A-PTD)</td>
+              </tr>
+              <tr>
+                <td>Mutated NPM1 without FLT3-ITD</td>
+                <td>t(9;11) MLLT3::KMT2A</td>
+                <td>t(9;22) BCR::ABL1</td>
+              </tr>
+              <tr>
+                <td>In-frame bZIP CEBPA mutation</td>
+                <td>Other unclassified cytogenetic/molecular abnormalities</td>
+                <td>t(8;16) KAT6A::CREBBP</td>
+              </tr>
+              <tr>
+                <td></td>
+                <td></td>
+                <td>inv(3) or t(3;3) GATA2/MECOM or other MECOM rearrangements</td>
+              </tr>
+              <tr>
+                <td></td>
+                <td></td>
+                <td>-5/del(5q), -7, -17/abn(17p), complex or monosomal karyotype</td>
+              </tr>
+              <tr>
+                <td></td>
+                <td></td>
+                <td>Mutated ASXL1, BCOR, EZH2, RUNX1, SF3B1, SRSF2, STAG2, U2AF1, ZRSR2 (without favourable lesions)</td>
+              </tr>
+              <tr>
+                <td></td>
+                <td></td>
+                <td>Mutated TP53</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout info">
+          Co-mutations matter: NPM1 + FLT3-ITD is worse with DNMT3A co-mutation; NPM1 + NRAS is better with DNMT3A co-mutation; MLL-PTD + FLT3 or DNMT3A + IDH2 co-mutation is particularly adverse.
+        </div>
+      </div>
+    </section>
+
+    <section id="treatment" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Treatment Strategy: From Induction to Maintenance</h2>
+          <p>Treatment goals range from palliative control to cure. Decisions depend on fitness, genetics, and MRD.</p>
+        </div>
+        <div class="callout info">
+          Intensive, curative therapy benefits many younger fit patients, while older patients often need less toxic regimens. New targeted therapies are improving outcomes across age groups. Trial enrolment should be considered whenever possible.
+        </div>
+
+        <div class="grid two">
+          <div class="card">
+            <h3>Key Definitions</h3>
+            <ul>
+              <li>CR: &lt; 5% blasts, neutrophils &ge; 1 x 10^9/L, platelets &gt; 100 x 10^9/L, no extramedullary disease, durable &ge; 28 days.</li>
+              <li>CRi: CR with incomplete count recovery; associated with worse outcomes.</li>
+              <li>MRD negative response predicts better long-term survival.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>General Treatment Goals</h3>
+            <ul>
+              <li>Reduce disease bulk, restore normal haematopoiesis.</li>
+              <li>Use consolidation to prevent relapse.</li>
+              <li>Use MRD to guide post-remission decisions.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="section-header">
+          <h3>Induction: Fit Patients</h3>
+        </div>
+        <div class="grid three">
+          <div class="card">
+            <h4>Standard 7+3</h4>
+            <p>Daunorubicin 45 to 60 mg/m^2 for 3 days + Cytarabine 100 to 200 mg/m^2 for 7 to 10 days.</p>
+          </div>
+          <div class="card">
+            <h4>Alternatives</h4>
+            <p>Other anthracyclines or higher doses have not shown consistent superiority. FLAG-Ida is more intensive but more toxic.</p>
+          </div>
+          <div class="card">
+            <h4>Expected CR Rates</h4>
+            <p>75 to 85% in &lt; 60 years; 50 to 60% in older patients. About 70% achieve CR after one course. Lack of blast reduction to &lt; 15% after course 1 or failure of CR after course 2 suggests refractory disease.</p>
+          </div>
+        </div>
+
+        <div class="section-header">
+          <h3>Targeted Additions to Induction</h3>
+        </div>
+        <div class="grid three">
+          <div class="card">
+            <h4>Midostaurin (FLT3)</h4>
+            <p>50 mg twice daily on days 8 to 21 during induction and consolidation, then 12 months maintenance. Improves survival via relapse reduction regardless of FLT3 mutation type or ITD allelic ratio.</p>
+          </div>
+          <div class="card">
+            <h4>Gemtuzumab Ozogamicin</h4>
+            <p>CD33-directed ADC. Improves survival in favourable or intermediate risk AML. Not assigned by CD33 level. Highly active in APML but not licensed there.</p>
+          </div>
+          <div class="card">
+            <h4>CPX-351 (Vyxeos)</h4>
+            <p>Liposomal 5:1 cytarabine:daunorubicin. Approved for tAML or AML with MDS-related changes. 5-year OS ~18% vs 8% with 7+3 in trial, better tolerated and more patients proceed to SCT; less benefit with TP53 mutations.</p>
+          </div>
+        </div>
+        <div class="callout info">
+          Newer FLT3 inhibitors (gilteritinib, crenolanib, quizartinib) have strong activity in relapsed disease and are being combined with chemotherapy. Gilteritinib plus azacitidine did not improve survival in unfit newly diagnosed FLT3-mutant AML despite higher response rates.
+        </div>
+
+        <div class="section-header">
+          <h3>Unfit Patients: Venetoclax-Based Therapy</h3>
+        </div>
+        <div class="grid two">
+          <div class="card">
+            <h4>Venetoclax + HMA or LDAC</h4>
+            <p>VIALE-A and VIALE-C showed higher CR and OS vs HMA or LDAC alone. Particularly effective in NPM1 and IDH mutated AML and may target leukaemia stem cells via oxidative phosphorylation dependence.</p>
+          </div>
+          <div class="card">
+            <h4>Important Caveats</h4>
+            <ul>
+              <li>Prolonged cytopenias are common; not always tolerated in frail patients.</li>
+              <li>Resistance is more common with FLT3 or RAS mutations.</li>
+              <li>TP53 mutated AML can have high CR rates but poor durability.</li>
+              <li>Venetoclax combinations are intermediate-intensity, often continuous, and may need MRD-guided de-escalation.</li>
+              <li>MRD-directed de-escalation after ~12 cycles is being explored in sensitive genotypes (e.g., NPM1-mutant).</li>
+            </ul>
+          </div>
+        </div>
+        <div class="callout info">
+          In venetoclax plus azacitidine cohorts, achieving MRD negativity at any time point has been associated with overall survival around 84.6% at 18 months. A survival plateau of roughly 30 to 40% has been observed in some studies, and trials such as VICTOR are exploring how these regimens compare to intensive therapy in sensitive genotypes.
+        </div>
+
+        <div class="section-header">
+          <h3>Consolidation and SCT</h3>
+        </div>
+        <div class="grid three">
+          <div class="card">
+            <h4>High-Dose Cytarabine</h4>
+            <p>3 g/m^2 twice daily on alternate days for 5 days. Dose 1.5 g/m^2 often used in &gt; 60 years. Two consolidation courses reduce relapse risk versus one.</p>
+          </div>
+          <div class="card">
+            <h4>Allogeneic SCT</h4>
+            <p>Reduces relapse (from ~45 to 50% down to ~20 to 25%) but adds non-relapse mortality (~20%). Best for intermediate or adverse risk AML; usually not indicated in favourable risk CR1.</p>
+          </div>
+          <div class="card">
+            <h4>Autologous SCT</h4>
+            <p>Option when donor unavailable; higher relapse but lower NRM (~5 to 10%).</p>
+          </div>
+        </div>
+
+        <div class="section-header">
+          <h3>Maintenance</h3>
+        </div>
+        <div class="grid three">
+          <div class="card">
+            <h4>Oral Azacitidine (CC-486)</h4>
+            <p>Improves OS by ~10 months in older patients in CR1 not proceeding to SCT. Benefit independent of NPM1 or FLT3 status.</p>
+          </div>
+          <div class="card">
+            <h4>Midostaurin Maintenance</h4>
+            <p>Used in FLT3-mutated AML not proceeding to SCT; benefit not definitive but commonly applied.</p>
+          </div>
+          <div class="card">
+            <h4>Post-SCT Maintenance</h4>
+            <p>Sorafenib shows benefit in FLT3-ITD post SCT. Gilteritinib shows benefit mainly in MRD-positive subgroup.</p>
+          </div>
+        </div>
+        <div class="callout warning">
+          Fitness matters: Ferrara criteria help predict intensive therapy tolerance. Treatment-related mortality rises from &lt; 5% in fit patients to around 15% in unfit patients.
+        </div>
+      </div>
+    </section>
+
+    <section id="mrd" class="section alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>MRD: The Most Powerful Dynamic Prognostic Tool</h2>
+          <p>MRD status refines risk, guides consolidation, and predicts relapse.</p>
+        </div>
+        <div class="grid three">
+          <div class="card">
+            <h4>RT-qPCR</h4>
+            <p>Sensitivity 1 in 10^5 in marrow. Applicable to ~50% (fusion genes, NPM1).</p>
+          </div>
+          <div class="card">
+            <h4>Flow Cytometry</h4>
+            <p>Applies to ~90% via LAIPs. Sensitivity 1 in 10^3 to 1 in 10^4. Standardisation still evolving.</p>
+          </div>
+          <div class="card">
+            <h4>NGS MRD</h4>
+            <p>Potentially universal but some genes (DNMT3A, TET2, ASXL1) can reflect clonal haematopoiesis rather than true MRD.</p>
+          </div>
+          <div class="card">
+            <h4>Timing</h4>
+            <p>Assess after induction, after consolidation, and serially for molecular relapse. Trends over time are often more informative than single results.</p>
+          </div>
+        </div>
+        <div class="callout info">
+          In intermediate-risk AML, MRD positivity after induction predicts relapse and supports allogeneic SCT in CR1. For NPM1-mutated AML, MRD positivity after induction predicts relapse rates as high as 86% versus ~34% if MRD negative.
+        </div>
+        <div class="callout warning">
+          Flow MRD after course 2 can stratify relapse risk (e.g., MRD &gt; 0.1% has the highest relapse risk). Pre-SCT MRD positivity is associated with worse outcomes, though rapid donor chimerism may mitigate risk.
+        </div>
+      </div>
+    </section>
+
+    <section id="apl" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Acute Promyelocytic Leukaemia (APML) — Special Case</h2>
+          <p>PML::RARA defines a highly curable subtype when treated promptly.</p>
+        </div>
+        <div class="grid two">
+          <div class="card">
+            <h3>Therapy</h3>
+            <ul>
+              <li>ATRA + ATO is the standard for low-risk disease (WCC &lt; 10 x 10^9/L), with survival &gt; 95%.</li>
+              <li>ATRA + idarubicin yields survival &gt; 80%.</li>
+              <li>High-risk patients may need ATRA + ATO plus brief GO or idarubicin.</li>
+              <li>Chemo-free regimens increase differentiation syndrome risk and require vigilance.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Differentiation Syndrome</h3>
+            <ul>
+              <li>Signs: fever, weight gain, respiratory distress, pulmonary infiltrates, effusions, hyperleucocytosis.</li>
+              <li>Management: stop therapy and give dexamethasone 10 mg IV every 12 hours for at least 3 days.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="callout warning">
+          APML MRD monitoring: low-risk patients with rapid molecular remission may not need routine post-therapy monitoring. High-risk patients should be monitored (often every 3 months) for up to 3 years due to relapse risk up to 25%.
+        </div>
+      </div>
+    </section>
+
+    <section id="novel" class="section alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Novel Agents and Emerging Therapies</h2>
+          <p>Targeted, epigenetic, and immunologic therapies are reshaping AML care.</p>
+        </div>
+        <div class="grid three">
+          <div class="card">
+            <h4>IDH Inhibitors</h4>
+            <p>Ivosidenib (IDH1) and Enasidenib (IDH2) reverse differentiation block. Differentiation syndrome can occur. Ivosidenib + azacitidine improves OS in unfit IDH1-mutant AML.</p>
+          </div>
+          <div class="card">
+            <h4>DOT1L / Menin</h4>
+            <p>Pinometostat (DOT1L inhibitor) shows activity in KMT2A-rearranged AML but requires prolonged infusion. Menin inhibitors (KO-539, Revumenib) show strong responses in relapsed AML.</p>
+          </div>
+          <div class="card">
+            <h4>TP53 Targeting</h4>
+            <p>Eprenetapopt + azacitidine shows promising response rates (~44%) in TP53-mutant myeloid malignancies.</p>
+          </div>
+          <div class="card">
+            <h4>Antibody Therapies</h4>
+            <p>CD47 and CD70 antibodies, BiTEs and DARTs (CD123, CD33) are in development.</p>
+          </div>
+          <div class="card">
+            <h4>Cellular Immunotherapy</h4>
+            <p>CAR-T and engineered T or NK cells are limited by lack of AML-specific targets; CD33, CD123 and CLL-1 are under study.</p>
+          </div>
+          <div class="card">
+            <h4>Precision Future</h4>
+            <p>Multi-omics, single-cell profiling, and knowledge-bank algorithms will drive personalised therapy.</p>
+          </div>
+        </div>
+        <div class="callout info">
+          IDH inhibitor trials: Ivosidenib + azacitidine improved median OS (~24.0 vs 7.9 months) in IDH1-mutant unfit AML. Enasidenib + azacitidine improved responses but not OS in IDH2-mutant AML, likely due to effective subsequent therapies. Optimal sequencing versus venetoclax-based regimens remains unsettled.
+        </div>
+      </div>
+    </section>
+
+    <section id="relapse" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Resistance and Relapse</h2>
+          <p>Relapse remains common and management aims must be explicit.</p>
+        </div>
+        <div class="grid two">
+          <div class="card">
+            <h3>Reality Check</h3>
+            <ul>
+              <li>&gt; 80% of &lt; 60 years achieve CR; ~60% of &gt; 60 years achieve CR.</li>
+              <li>About 50% or more will relapse.</li>
+              <li>Re-induction rarely cures unless consolidated with transplant.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Strategy</h3>
+            <ul>
+              <li>Clarify curative vs palliative intent early.</li>
+              <li>Consider allogeneic SCT in CR2 where feasible.</li>
+              <li>Autologous SCT may be an option if MRD negative and no donor.</li>
+              <li>Gilteritinib has phase 3 evidence of superiority in R/R FLT3-mutant AML.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="callout info">
+          In APML relapse, confirm PML::RARA and consider ATO-based salvage. Autograft is reasonable if molecularly negative; allogeneic SCT if MRD persists.
+        </div>
+      </div>
+    </section>
+
+    <section id="future" class="section alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Future Directions</h2>
+          <p>AML care is moving toward multi-omic, precision, and adaptive therapy.</p>
+        </div>
+        <div class="grid three">
+          <div class="card">
+            <h3>Deeper Biology</h3>
+            <p>Epigenetic, metabolic, proteomic, and single-cell profiling will refine classification and reveal new therapeutic vulnerabilities.</p>
+          </div>
+          <div class="card">
+            <h3>Knowledge Banks</h3>
+            <p>Large-scale genomic-clinical databases (e.g., international consortia such as HARMONY) can improve individual outcome prediction and guide therapy.</p>
+          </div>
+          <div class="card">
+            <h3>Trial Innovation</h3>
+            <p>Adaptive, biomarker-driven trials such as Beat AML are models for integrating genetics into real-time therapy choices.</p>
+          </div>
+          <div class="card">
+            <h3>Earlier Intervention</h3>
+            <p>Future strategies may treat clonal haematopoiesis or antecedent MDS/MPN earlier to prevent AML development.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="figures" class="section alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Figure Walkthroughs (Plain-Language Messages)</h2>
+          <p>Each figure distilled into simple take-home points.</p>
+        </div>
+        <div class="figure-grid">
+          <div class="figure-card">
+            <h3>Figure 1: Incidence by Age and Sex</h3>
+            <img src="assets/figures/fig32_1.png" alt="Incidence of AML by age group and sex" />
+            <div class="figure-caption">AML is rare in children, rises steadily with age, and peaks in the 80s. Men have higher incidence across age groups.</div>
+          </div>
+
+          <div class="figure-card">
+            <h3>Figure 2: Molecular Landscape (Younger Adults)</h3>
+            <img src="assets/figures/fig32_2.png" alt="Molecular landscape of AML in younger adults" />
+            <div class="figure-caption">Driver mutations cluster by subtype. For example, t(15;17) often co-occurs with FLT3-TKD, t(8;21) with KIT, and inv(16) with KRAS/NRAS. Some genes (DNMT3A, FLT3-ITD) span multiple groups.</div>
+          </div>
+
+          <div class="figure-card">
+            <h3>Figure 3: Functional Mutation Classes</h3>
+            <img src="assets/figures/fig32_3.png" alt="Functional classification of common AML driver mutations" />
+            <div class="figure-caption">AML biology is built from 8 classes: transcription factor fusions, NPM1, signalling, epigenetic modifiers, spliceosome, transcription factors, tumour suppressors, and cohesin.</div>
+          </div>
+
+          <div class="figure-card">
+            <h3>Figure 4 (Part A): Clonal Evolution Patterns</h3>
+            <img src="assets/figures/fig32_4.png" alt="Clonal evolution scatter plots and relapse patterns" />
+            <div class="figure-caption">Relapse can occur via linear evolution (dominant clone gains new mutations) or branched evolution (subclones expand under treatment pressure). Resistant clones often pre-exist at low levels.</div>
+          </div>
+
+          <div class="figure-card">
+            <h3>Figure 4 (Part B): Longitudinal Clonal Shifts</h3>
+            <img src="assets/figures/fig32_4b.png" alt="Clonal dynamics over time during treatment" />
+            <div class="figure-caption">Therapy selects for resistant subclones (e.g., NRAS) and shifts clonal composition across baseline, on-treatment, and relapse samples.</div>
+          </div>
+
+          <div class="figure-card">
+            <h3>Figure 5: ICC Classification Tree</h3>
+            <img src="assets/figures/fig32_5.png" alt="ICC AML classification decision tree" />
+            <div class="figure-caption">Genetic abnormalities are checked first. If present, AML is diagnosed even with 10 to 19% blasts. Without defining lesions, cases are split into MDS/AML or AML based on blast count, then subtyped by TP53, MDS-related genes or cytogenetics.</div>
+          </div>
+
+          <div class="figure-card">
+            <h3>Figure 6: Gene-Gene Interaction in Prognosis</h3>
+            <img src="assets/figures/fig32_6.png" alt="Survival curves showing gene-gene interaction effects" />
+            <div class="figure-caption">Risk is not single-gene. NPM1 + FLT3-ITD becomes worse with DNMT3A; NPM1 + NRAS becomes better with DNMT3A; MLL-PTD + FLT3 or DNMT3A + IDH2 is particularly adverse.</div>
+          </div>
+
+          <div class="figure-card">
+            <h3>Figure 7: MRD Predicts Relapse</h3>
+            <img src="assets/figures/fig32_7.png" alt="MRD survival and relapse curves in NPM1-mutated AML" />
+            <div class="figure-caption">MRD positivity after induction strongly predicts relapse and worse survival, even within genetic risk groups. In NPM1-mutated AML, MRD-positive patients relapse far more often.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="quiz" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Knowledge Check</h2>
+          <p>MCQs and EMQs in clinical vignette style. Select one answer, then check your score.</p>
+        </div>
+        <div class="quiz" data-quiz>
+          <div class="question" data-answer="B">
+            <p>1. Which exposure is a proven lifestyle or occupational risk factor for AML?</p>
+            <div class="options">
+              <button data-option="A">Obesity alone</button>
+              <button data-option="B">Benzene exposure</button>
+              <button data-option="C">Coffee intake</button>
+              <button data-option="D">Viral hepatitis</button>
+            </div>
+            <div class="explanation">Benzene is the only proven occupational or lifestyle cause of AML.</div>
+          </div>
+          <div class="question" data-answer="C">
+            <p>2. Hyperleucocytosis in AML is defined as WCC:</p>
+            <div class="options">
+              <button data-option="A">&gt; 25 x 10^9/L</button>
+              <button data-option="B">&gt; 50 x 10^9/L</button>
+              <button data-option="C">&gt; 100 x 10^9/L</button>
+              <button data-option="D">&gt; 200 x 10^9/L</button>
+            </div>
+            <div class="explanation">Hyperleucocytosis is WCC &gt; 100 x 10^9/L and occurs in ~10%.</div>
+          </div>
+          <div class="question" data-answer="A">
+            <p>3. Core-binding factor AML includes which fusion?</p>
+            <div class="options">
+              <button data-option="A">RUNX1::RUNX1T1</button>
+              <button data-option="B">PML::RARA</button>
+              <button data-option="C">BCR::ABL1</button>
+              <button data-option="D">KMT2A::MLLT10</button>
+            </div>
+            <div class="explanation">Core-binding factor AML includes t(8;21) RUNX1::RUNX1T1 and inv(16) CBFB::MYH11.</div>
+          </div>
+          <div class="question" data-answer="D">
+            <p>4. Which mutation class is most commonly found in clonal haematopoiesis and is an early AML event?</p>
+            <div class="options">
+              <button data-option="A">Signalling pathway mutations</button>
+              <button data-option="B">NPM1 mutations</button>
+              <button data-option="C">Cohesin complex mutations</button>
+              <button data-option="D">Epigenetic modifier mutations</button>
+            </div>
+            <div class="explanation">Epigenetic modifier mutations (DNMT3A, TET2, ASXL1) are common early events.</div>
+          </div>
+          <div class="question" data-answer="B">
+            <p>5. Which is true about FLT3-ITD?</p>
+            <div class="options">
+              <button data-option="A">It is usually favourable risk</button>
+              <button data-option="B">It is associated with adverse prognosis</button>
+              <button data-option="C">It is only seen in APML</button>
+              <button data-option="D">It is mutually exclusive with any other mutation</button>
+            </div>
+            <div class="explanation">FLT3-ITD is associated with adverse prognosis.</div>
+          </div>
+          <div class="question" data-answer="A">
+            <p>6. What defines CR in AML?</p>
+            <div class="options">
+              <button data-option="A">&lt; 5% blasts and count recovery with no extramedullary disease</button>
+              <button data-option="B">No blasts on peripheral smear only</button>
+              <button data-option="C">Negative flow cytometry only</button>
+              <button data-option="D">Normal cytogenetics only</button>
+            </div>
+            <div class="explanation">CR is defined by marrow blasts &lt; 5% plus peripheral count recovery and no extramedullary disease.</div>
+          </div>
+          <div class="question" data-answer="C">
+            <p>7. Which therapy is standard for unfit AML patients?</p>
+            <div class="options">
+              <button data-option="A">High-dose cytarabine</button>
+              <button data-option="B">FLAG-Ida</button>
+              <button data-option="C">Venetoclax + azacitidine</button>
+              <button data-option="D">Allogeneic SCT upfront</button>
+            </div>
+            <div class="explanation">Venetoclax with HMA is standard for unfit patients.</div>
+          </div>
+          <div class="question" data-answer="B">
+            <p>8. APML therapy depends on which translocation?</p>
+            <div class="options">
+              <button data-option="A">t(8;21)</button>
+              <button data-option="B">t(15;17) PML::RARA</button>
+              <button data-option="C">inv(16)</button>
+              <button data-option="D">t(6;9)</button>
+            </div>
+            <div class="explanation">APML is defined by t(15;17) PML::RARA and responds to ATRA and ATO.</div>
+          </div>
+          <div class="question" data-answer="D">
+            <p>9. Which mutation is strongly associated with complex karyotype AML?</p>
+            <div class="options">
+              <button data-option="A">KIT</button>
+              <button data-option="B">CEBPA</button>
+              <button data-option="C">NPM1</button>
+              <button data-option="D">TP53</button>
+            </div>
+            <div class="explanation">TP53 mutations are common in complex karyotype AML.</div>
+          </div>
+          <div class="question" data-answer="A">
+            <p>10. What is a key message of MRD assessment?</p>
+            <div class="options">
+              <button data-option="A">MRD positivity after induction predicts relapse</button>
+              <button data-option="B">MRD is not applicable in AML</button>
+              <button data-option="C">MRD is only useful in APML</button>
+              <button data-option="D">MRD replaces the need for genetics</button>
+            </div>
+            <div class="explanation">MRD positivity after induction strongly predicts relapse risk.</div>
+          </div>
+          <div class="question" data-answer="C">
+            <p>11. A 68-year-old with AML and complex karyotype also has a TP53 mutation. Which ELN 2022 risk category is most appropriate?</p>
+            <div class="options">
+              <button data-option="A">Favourable</button>
+              <button data-option="B">Intermediate</button>
+              <button data-option="C">Adverse</button>
+              <button data-option="D">Cannot be classified</button>
+            </div>
+            <div class="explanation">TP53 mutation and complex karyotype place patients in adverse-risk AML.</div>
+          </div>
+          <div class="question" data-answer="D">
+            <p>12. A 54-year-old presents with WCC 120 x 10^9/L, dyspnoea, and confusion. Which emergency complication is most likely?</p>
+            <div class="options">
+              <button data-option="A">Autoimmune haemolysis</button>
+              <button data-option="B">Splenic rupture</button>
+              <button data-option="C">HLH</button>
+              <button data-option="D">Leucostasis</button>
+            </div>
+            <div class="explanation">Hyperleucocytosis can cause leucostasis with pulmonary and neurologic symptoms.</div>
+          </div>
+          <div class="question" data-answer="A">
+            <p>13. A 32-year-old with t(8;21) AML has a KIT mutation. Which statement is most accurate?</p>
+            <div class="options">
+              <button data-option="A">KIT mutations are common in t(8;21) AML and can worsen risk</button>
+              <button data-option="B">KIT mutations are exclusive to APML</button>
+              <button data-option="C">KIT mutations have no prognostic relevance</button>
+              <button data-option="D">KIT mutations are only seen in paediatric AML</button>
+            </div>
+            <div class="explanation">KIT mutations often co-occur with t(8;21) and can modify risk.</div>
+          </div>
+          <div class="question" data-answer="B">
+            <p>14. A 60-year-old with t(15;17) develops bleeding and DIC. The most urgent therapy is:</p>
+            <div class="options">
+              <button data-option="A">High-dose cytarabine</button>
+              <button data-option="B">Immediate ATRA</button>
+              <button data-option="C">Watchful waiting</button>
+              <button data-option="D">Rituximab</button>
+            </div>
+            <div class="explanation">APML with DIC requires immediate ATRA to reverse coagulopathy.</div>
+          </div>
+          <div class="question" data-answer="C">
+            <p>15. A 74-year-old unfit for intensive therapy has NPM1-mutated AML. Best standard induction approach?</p>
+            <div class="options">
+              <button data-option="A">7+3 alone</button>
+              <button data-option="B">FLAG-Ida</button>
+              <button data-option="C">Venetoclax + azacitidine</button>
+              <button data-option="D">Allogeneic SCT upfront</button>
+            </div>
+            <div class="explanation">Venetoclax plus HMA is standard for unfit patients and is highly active in NPM1-mutated AML.</div>
+          </div>
+          <div class="question" data-answer="A">
+            <p>16. A patient has AML with inv(16)/CBFB::MYH11. Which risk group is typical?</p>
+            <div class="options">
+              <button data-option="A">Favourable</button>
+              <button data-option="B">Intermediate</button>
+              <button data-option="C">Adverse</button>
+              <button data-option="D">Unclassifiable</button>
+            </div>
+            <div class="explanation">Core-binding factor AML (inv16) is favourable risk.</div>
+          </div>
+          <div class="question" data-answer="D">
+            <p>17. Which mutation class is most characteristic of AML arising from MDS?</p>
+            <div class="options">
+              <button data-option="A">NPM1</button>
+              <button data-option="B">FLT3-ITD</button>
+              <button data-option="C">KIT</button>
+              <button data-option="D">Spliceosome mutations (e.g., SRSF2, SF3B1)</button>
+            </div>
+            <div class="explanation">Spliceosome mutations are pathognomonic for AML arising from MDS.</div>
+          </div>
+          <div class="question" data-answer="B">
+            <p>18. Which pair is mutually exclusive in AML?</p>
+            <div class="options">
+              <button data-option="A">NRAS and KRAS</button>
+              <button data-option="B">IDH1/2 mutations and TET2 mutations</button>
+              <button data-option="C">RUNX1 and CEBPA</button>
+              <button data-option="D">FLT3-ITD and NPM1</button>
+            </div>
+            <div class="explanation">IDH1/2 mutations are mutually exclusive with TET2 mutations.</div>
+          </div>
+          <div class="question" data-answer="A">
+            <p>19. A 55-year-old with tAML and MDS-related cytogenetics is fit for intensive therapy. Which induction is preferred?</p>
+            <div class="options">
+              <button data-option="A">CPX-351</button>
+              <button data-option="B">Low-dose cytarabine</button>
+              <button data-option="C">ATRA + ATO</button>
+              <button data-option="D">Single-agent azacitidine</button>
+            </div>
+            <div class="explanation">CPX-351 is approved for tAML and AML with MDS-related changes.</div>
+          </div>
+          <div class="question" data-answer="C">
+            <p>20. A patient with NPM1-mutated AML in CR after induction is MRD-positive by RT-qPCR. Best next step is:</p>
+            <div class="options">
+              <button data-option="A">Observation only</button>
+              <button data-option="B">Stop consolidation</button>
+              <button data-option="C">Consider allogeneic SCT in CR1</button>
+              <button data-option="D">Switch to ATRA</button>
+            </div>
+            <div class="explanation">MRD positivity predicts high relapse risk and supports SCT in CR1 for intermediate-risk cases.</div>
+          </div>
+
+          <div class="quiz-actions">
+            <button class="btn primary" data-check>Check Answers</button>
+            <button class="btn ghost" data-reset>Reset</button>
+            <div class="score" data-score>Score: 0/20</div>
+          </div>
+          <div class="remark" data-remark></div>
+        </div>
+
+        <div class="assessment" data-emq>
+          <h3>Extended Matching Questions (EMQs)</h3>
+          <p>Choose the single best answer from the options for each vignette.</p>
+          <div class="emq-options card">
+            <strong>Options (A–J):</strong>
+            <ul>
+              <li>A. ATRA + ATO</li>
+              <li>B. CPX-351</li>
+              <li>C. Venetoclax + azacitidine</li>
+              <li>D. Midostaurin + 7+3</li>
+              <li>E. Gemtuzumab ozogamicin + 7+3</li>
+              <li>F. High-dose cytarabine consolidation</li>
+              <li>G. Allogeneic SCT in CR1</li>
+              <li>H. MRD monitoring with RT-qPCR</li>
+              <li>I. IDH inhibitor therapy</li>
+              <li>J. Supportive care only</li>
+            </ul>
+          </div>
+
+          <div class="question" data-answer="A">
+            <p>EMQ 1. A 40-year-old presents with pancytopenia and DIC. Cytogenetics shows t(15;17). Best initial therapy?</p>
+            <div class="options">
+              <button data-option="A">A</button><button data-option="B">B</button><button data-option="C">C</button><button data-option="D">D</button><button data-option="E">E</button><button data-option="F">F</button><button data-option="G">G</button><button data-option="H">H</button><button data-option="I">I</button><button data-option="J">J</button>
+            </div>
+            <div class="explanation">APL responds to ATRA + ATO, and urgent ATRA is life-saving.</div>
+          </div>
+
+          <div class="question" data-answer="B">
+            <p>EMQ 2. A 72-year-old with therapy-related AML and MDS-related cytogenetics is fit for intensive therapy. Best induction?</p>
+            <div class="options">
+              <button data-option="A">A</button><button data-option="B">B</button><button data-option="C">C</button><button data-option="D">D</button><button data-option="E">E</button><button data-option="F">F</button><button data-option="G">G</button><button data-option="H">H</button><button data-option="I">I</button><button data-option="J">J</button>
+            </div>
+            <div class="explanation">CPX-351 is approved for tAML or AML with MDS-related changes.</div>
+          </div>
+
+          <div class="question" data-answer="C">
+            <p>EMQ 3. An 80-year-old with de novo AML, ECOG 3, and NPM1 mutation. Best treatment backbone?</p>
+            <div class="options">
+              <button data-option="A">A</button><button data-option="B">B</button><button data-option="C">C</button><button data-option="D">D</button><button data-option="E">E</button><button data-option="F">F</button><button data-option="G">G</button><button data-option="H">H</button><button data-option="I">I</button><button data-option="J">J</button>
+            </div>
+            <div class="explanation">Venetoclax + azacitidine is standard for unfit patients and effective in NPM1-mutant AML.</div>
+          </div>
+
+          <div class="question" data-answer="D">
+            <p>EMQ 4. A 52-year-old with newly diagnosed FLT3-ITD AML is fit for intensive therapy. Best induction approach?</p>
+            <div class="options">
+              <button data-option="A">A</button><button data-option="B">B</button><button data-option="C">C</button><button data-option="D">D</button><button data-option="E">E</button><button data-option="F">F</button><button data-option="G">G</button><button data-option="H">H</button><button data-option="I">I</button><button data-option="J">J</button>
+            </div>
+            <div class="explanation">Midostaurin plus 7+3 improves survival in FLT3-mutated AML.</div>
+          </div>
+
+          <div class="question" data-answer="E">
+            <p>EMQ 5. A 45-year-old with favourable-risk AML and CD33 positivity is treated with intensive therapy. Best adjunct to reduce relapse?</p>
+            <div class="options">
+              <button data-option="A">A</button><button data-option="B">B</button><button data-option="C">C</button><button data-option="D">D</button><button data-option="E">E</button><button data-option="F">F</button><button data-option="G">G</button><button data-option="H">H</button><button data-option="I">I</button><button data-option="J">J</button>
+            </div>
+            <div class="explanation">Gemtuzumab ozogamicin improves survival in favourable/intermediate-risk AML.</div>
+          </div>
+
+          <div class="question" data-answer="F">
+            <p>EMQ 6. A 29-year-old with CBF-AML in CR after induction. Best consolidation strategy?</p>
+            <div class="options">
+              <button data-option="A">A</button><button data-option="B">B</button><button data-option="C">C</button><button data-option="D">D</button><button data-option="E">E</button><button data-option="F">F</button><button data-option="G">G</button><button data-option="H">H</button><button data-option="I">I</button><button data-option="J">J</button>
+            </div>
+            <div class="explanation">High-dose cytarabine consolidation is standard for favourable-risk AML.</div>
+          </div>
+
+          <div class="question" data-answer="G">
+            <p>EMQ 7. A 58-year-old with intermediate-risk AML is MRD-positive after induction. Best next step?</p>
+            <div class="options">
+              <button data-option="A">A</button><button data-option="B">B</button><button data-option="C">C</button><button data-option="D">D</button><button data-option="E">E</button><button data-option="F">F</button><button data-option="G">G</button><button data-option="H">H</button><button data-option="I">I</button><button data-option="J">J</button>
+            </div>
+            <div class="explanation">MRD positivity in intermediate-risk AML supports allogeneic SCT in CR1.</div>
+          </div>
+
+          <div class="question" data-answer="H">
+            <p>EMQ 8. A patient with NPM1-mutated AML in CR requires sensitive monitoring of relapse risk. Best modality?</p>
+            <div class="options">
+              <button data-option="A">A</button><button data-option="B">B</button><button data-option="C">C</button><button data-option="D">D</button><button data-option="E">E</button><button data-option="F">F</button><button data-option="G">G</button><button data-option="H">H</button><button data-option="I">I</button><button data-option="J">J</button>
+            </div>
+            <div class="explanation">RT-qPCR is highly sensitive for NPM1 MRD monitoring.</div>
+          </div>
+
+          <div class="question" data-answer="I">
+            <p>EMQ 9. A 67-year-old unfit for intensive therapy has IDH1-mutant AML. Best targeted option?</p>
+            <div class="options">
+              <button data-option="A">A</button><button data-option="B">B</button><button data-option="C">C</button><button data-option="D">D</button><button data-option="E">E</button><button data-option="F">F</button><button data-option="G">G</button><button data-option="H">H</button><button data-option="I">I</button><button data-option="J">J</button>
+            </div>
+            <div class="explanation">IDH inhibitors are effective in IDH-mutant AML and are used especially in unfit patients or R/R disease.</div>
+          </div>
+
+          <div class="question" data-answer="J">
+            <p>EMQ 10. An 89-year-old with severe frailty, multiple comorbidities, and AML prefers comfort-focused care. Best approach?</p>
+            <div class="options">
+              <button data-option="A">A</button><button data-option="B">B</button><button data-option="C">C</button><button data-option="D">D</button><button data-option="E">E</button><button data-option="F">F</button><button data-option="G">G</button><button data-option="H">H</button><button data-option="I">I</button><button data-option="J">J</button>
+            </div>
+            <div class="explanation">Supportive care only may be most appropriate for very frail patients.</div>
+          </div>
+
+          <div class="question" data-answer="D">
+            <p>EMQ 11. A 47-year-old with FLT3-TKD AML undergoes induction with 7+3. Which addition improves survival?</p>
+            <div class="options">
+              <button data-option="A">A</button><button data-option="B">B</button><button data-option="C">C</button><button data-option="D">D</button><button data-option="E">E</button><button data-option="F">F</button><button data-option="G">G</button><button data-option="H">H</button><button data-option="I">I</button><button data-option="J">J</button>
+            </div>
+            <div class="explanation">Midostaurin benefits both ITD and TKD FLT3 mutations.</div>
+          </div>
+
+          <div class="question" data-answer="G">
+            <p>EMQ 12. A 61-year-old with adverse-risk AML in CR has an available matched donor. Best consolidation?</p>
+            <div class="options">
+              <button data-option="A">A</button><button data-option="B">B</button><button data-option="C">C</button><button data-option="D">D</button><button data-option="E">E</button><button data-option="F">F</button><button data-option="G">G</button><button data-option="H">H</button><button data-option="I">I</button><button data-option="J">J</button>
+            </div>
+            <div class="explanation">Allogeneic SCT provides the greatest relapse reduction in adverse-risk AML.</div>
+          </div>
+
+          <div class="question" data-answer="F">
+            <p>EMQ 13. A 33-year-old with favourable-risk AML is in CR after induction. Next best consolidation?</p>
+            <div class="options">
+              <button data-option="A">A</button><button data-option="B">B</button><button data-option="C">C</button><button data-option="D">D</button><button data-option="E">E</button><button data-option="F">F</button><button data-option="G">G</button><button data-option="H">H</button><button data-option="I">I</button><button data-option="J">J</button>
+            </div>
+            <div class="explanation">High-dose cytarabine consolidation is standard in favourable-risk AML.</div>
+          </div>
+
+          <div class="question" data-answer="H">
+            <p>EMQ 14. A patient with core-binding factor AML has an informative RUNX1::RUNX1T1 fusion. Best MRD method?</p>
+            <div class="options">
+              <button data-option="A">A</button><button data-option="B">B</button><button data-option="C">C</button><button data-option="D">D</button><button data-option="E">E</button><button data-option="F">F</button><button data-option="G">G</button><button data-option="H">H</button><button data-option="I">I</button><button data-option="J">J</button>
+            </div>
+            <div class="explanation">RT-qPCR is appropriate for fusion transcript monitoring.</div>
+          </div>
+
+          <div class="question" data-answer="I">
+            <p>EMQ 15. A patient with IDH2-mutant AML relapses after HMA therapy and is unfit for intensive therapy. Best targeted agent?</p>
+            <div class="options">
+              <button data-option="A">A</button><button data-option="B">B</button><button data-option="C">C</button><button data-option="D">D</button><button data-option="E">E</button><button data-option="F">F</button><button data-option="G">G</button><button data-option="H">H</button><button data-option="I">I</button><button data-option="J">J</button>
+            </div>
+            <div class="explanation">IDH2 inhibitor therapy (enasidenib) is appropriate.</div>
+          </div>
+
+          <div class="question" data-answer="E">
+            <p>EMQ 16. A 50-year-old with favourable-risk AML receives induction. Which addition reduces relapse without improving CR rate?</p>
+            <div class="options">
+              <button data-option="A">A</button><button data-option="B">B</button><button data-option="C">C</button><button data-option="D">D</button><button data-option="E">E</button><button data-option="F">F</button><button data-option="G">G</button><button data-option="H">H</button><button data-option="I">I</button><button data-option="J">J</button>
+            </div>
+            <div class="explanation">Gemtuzumab ozogamicin reduces relapse risk and improves survival without raising CR rates.</div>
+          </div>
+
+          <div class="question" data-answer="C">
+            <p>EMQ 17. An 83-year-old with AML has IDH mutation and prefers oral outpatient therapy. Best approach?</p>
+            <div class="options">
+              <button data-option="A">A</button><button data-option="B">B</button><button data-option="C">C</button><button data-option="D">D</button><button data-option="E">E</button><button data-option="F">F</button><button data-option="G">G</button><button data-option="H">H</button><button data-option="I">I</button><button data-option="J">J</button>
+            </div>
+            <div class="explanation">Venetoclax + azacitidine is standard and effective in IDH-mutant AML.</div>
+          </div>
+
+          <div class="question" data-answer="G">
+            <p>EMQ 18. A 46-year-old with intermediate-risk AML has persistent MRD after two induction courses. Best consolidation?</p>
+            <div class="options">
+              <button data-option="A">A</button><button data-option="B">B</button><button data-option="C">C</button><button data-option="D">D</button><button data-option="E">E</button><button data-option="F">F</button><button data-option="G">G</button><button data-option="H">H</button><button data-option="I">I</button><button data-option="J">J</button>
+            </div>
+            <div class="explanation">Persistent MRD in intermediate-risk AML supports allogeneic SCT in CR1.</div>
+          </div>
+
+          <div class="question" data-answer="H">
+            <p>EMQ 19. A patient with NPM1-mutated AML enters CR after venetoclax/azacitidine. Best follow-up strategy?</p>
+            <div class="options">
+              <button data-option="A">A</button><button data-option="B">B</button><button data-option="C">C</button><button data-option="D">D</button><button data-option="E">E</button><button data-option="F">F</button><button data-option="G">G</button><button data-option="H">H</button><button data-option="I">I</button><button data-option="J">J</button>
+            </div>
+            <div class="explanation">RT-qPCR MRD monitoring for NPM1 is highly informative.</div>
+          </div>
+
+          <div class="question" data-answer="G">
+            <p>EMQ 20. A 39-year-old with adverse-risk AML in CR, MRD-positive, and a matched donor. Best next step?</p>
+            <div class="options">
+              <button data-option="A">A</button><button data-option="B">B</button><button data-option="C">C</button><button data-option="D">D</button><button data-option="E">E</button><button data-option="F">F</button><button data-option="G">G</button><button data-option="H">H</button><button data-option="I">I</button><button data-option="J">J</button>
+            </div>
+            <div class="explanation">Allogeneic SCT offers the best chance of durable remission in adverse-risk MRD-positive AML.</div>
+          </div>
+
+          <div class="quiz-actions">
+            <button class="btn primary" data-check>Check Answers</button>
+            <button class="btn ghost" data-reset>Reset</button>
+            <div class="score" data-score>Score: 0/20</div>
+          </div>
+          <div class="remark" data-remark></div>
+        </div>
+        <div class="assessment overall" data-overall>
+          <h3>Overall Performance</h3>
+          <p class="overall-note">Complete both MCQs and EMQs, then check answers to receive your combined feedback. Pass mark is 70%.</p>
+          <div class="remark" data-overall-remark></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="abbreviations" class="section alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Abbreviations</h2>
+          <p>Quick reference for common terms.</p>
+        </div>
+        <div class="grid three">
+          <div class="card">
+            <ul>
+              <li>AML: Acute Myeloid Leukaemia</li>
+              <li>APML/APL: Acute Promyelocytic Leukaemia</li>
+              <li>BM: Bone Marrow</li>
+              <li>PB: Peripheral Blood</li>
+              <li>WCC: White Cell Count</li>
+              <li>CR / CRi: Complete Remission / CR with incomplete recovery</li>
+              <li>MRD: Minimal/Measurable Residual Disease</li>
+              <li>SCT: Stem Cell Transplant</li>
+              <li>NRM: Non-Relapse Mortality</li>
+              <li>GvL: Graft vs Leukaemia</li>
+              <li>DIC: Disseminated Intravascular Coagulation</li>
+            </ul>
+          </div>
+          <div class="card">
+            <ul>
+              <li>CH: Clonal Haematopoiesis</li>
+              <li>CHIP: Clonal Haematopoiesis of Indeterminate Potential</li>
+              <li>tAML: Therapy-related AML</li>
+              <li>sAML: Secondary AML</li>
+              <li>MDS: Myelodysplastic Syndrome</li>
+              <li>MPN: Myeloproliferative Neoplasm</li>
+              <li>IC: Intensive Chemotherapy</li>
+              <li>HMA: Hypomethylating Agent</li>
+              <li>LDAC: Low-Dose Cytarabine</li>
+              <li>LAIP: Leukaemia-Associated Immunophenotype</li>
+            </ul>
+          </div>
+          <div class="card">
+            <ul>
+              <li>ELN: European Leukaemia Network</li>
+              <li>ICC: International Consensus Classification</li>
+              <li>WHO: World Health Organization</li>
+              <li>RT-qPCR: Reverse Transcriptase Quantitative PCR</li>
+              <li>NGS: Next-Generation Sequencing</li>
+              <li>BiTE/DART: Bispecific T-Cell Engager / Dual Affinity Retargeting</li>
+              <li>CAR-T: Chimeric Antigen Receptor T-cell</li>
+              <li>ATO: Arsenic Trioxide</li>
+              <li>ATRA: All-trans Retinoic Acid</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="bibliography" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Bibliography (Further Reading)</h2>
+          <p>Selected key references for deeper study.</p>
+        </div>
+        <ul class="bibliography">
+          <li>Arber DA, Orazi A, Hasserjian RP et al. (2022) International consensus classification of myeloid neoplasms and acute leukemias: integrating morphologic, clinical, and genomic data. Blood 140(11): 1200-28.</li>
+          <li>Dohner H, Weisdorf DJ, Bloomfield CD (2015) Acute myeloid leukemia. The New England Journal of Medicine 373(12): 1136-52.</li>
+          <li>Dohner H, Estey E, Grimwade D et al. (2017) Diagnosis and management of AML in adults: 2017 ELN recommendations. Blood 129(4): 424-47.</li>
+          <li>Dohner H, Wei AH, Appelbaum FR et al. (2022) Diagnosis and management of AML in adults: 2022 recommendations from ELN. Blood 140(12): 1345-77.</li>
+          <li>Grimwade D, Ivey A, Huntly B (2016) Molecular landscape of AML in younger adults. Blood 127(1): 29-41.</li>
+          <li>Ivey A, Hills RK, Simpson MA et al. (2016) Assessment of MRD in standard-risk AML. NEJM 374(5): 422-33.</li>
+          <li>Klco JM, Mullighan CG (2021) Germline predisposition to acute leukaemias. Nat Rev Cancer 21(2): 122-37.</li>
+          <li>McMahon CM, Ferng T, Canaani J et al. (2019) Clonal selection with RAS activation and FLT3 resistance. Cancer Discovery 9(8): 1050-63.</li>
+          <li>Papaemmanuil E, Gerstung M, Bullinger L et al. (2016) Genomic classification and prognosis in AML. NEJM 374(23): 2209-21.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand-pill">Blood&#x1FA78;Doctor</div>
+        <p>Educational resource for haematology trainees.</p>
+      </div>
+      <div>
+        <p><strong>Dr Abdul Mannan FRCPath FCPS</strong></p>
+        <p>blooddoctor.co@gmail.com</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
